@@ -43,10 +43,6 @@
       "destination": "https://walkup-hero.vercel.app/hype/s/:id"
     },
     {
-      "source": "/hype",
-      "destination": "https://walkup-hero.vercel.app/hype"
-    },
-    {
       "source": "/setup/:id",
       "destination": "/api/setup?id=:id"
     },
