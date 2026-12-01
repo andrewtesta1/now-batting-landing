@@ -1,41 +1,42 @@
 {
   "version": 1,
-  "chartDate": "2026-11-23",
+  "chartDate": "2026-11-30",
   "window": {
-    "start": "2026-10-26",
-    "end": "2026-11-22"
+    "start": "2026-11-02",
+    "end": "2026-11-29"
   },
   "url": "https://www.nowbattingapp.com/top-walk-up-songs",
   "entries": [
     {
       "rank": 1,
-      "trackId": "269573303",
-      "title": "Thriller",
-      "artist": "Michael Jackson",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/269573303.jpg",
-      "movement": {
-        "type": "same"
-      },
-      "lastWeek": 1
-    },
-    {
-      "rank": 2,
-      "trackId": "1127014316",
-      "title": "Ghostbusters",
-      "artist": "Ray Parker Jr.",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1127014316.jpg",
-      "movement": {
-        "type": "up",
-        "by": 1
-      },
-      "lastWeek": 3
-    },
-    {
-      "rank": 3,
       "trackId": "933984097",
       "title": "Fireball (feat. John Ryan)",
       "artist": "Pitbull",
       "artwork": "https://www.nowbattingapp.com/nb20/art/933984097.jpg",
+      "movement": {
+        "type": "up",
+        "by": 2
+      },
+      "lastWeek": 3
+    },
+    {
+      "rank": 2,
+      "trackId": "1631464175",
+      "title": "Pretty Girls Walk",
+      "artist": "Big Boss Vette",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1631464175.jpg",
+      "movement": {
+        "type": "up",
+        "by": 2
+      },
+      "lastWeek": 4
+    },
+    {
+      "rank": 3,
+      "trackId": "1572051818",
+      "title": "Enter Sandman",
+      "artist": "Metallica",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1572051818.jpg",
       "movement": {
         "type": "up",
         "by": 8
@@ -44,81 +45,79 @@
     },
     {
       "rank": 4,
-      "trackId": "1631464175",
-      "title": "Pretty Girls Walk",
-      "artist": "Big Boss Vette",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1631464175.jpg",
+      "trackId": "6769649578",
+      "title": "Shabang",
+      "artist": "Drake",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/6769649578.jpg",
       "movement": {
         "type": "up",
-        "by": 9
+        "by": 14
       },
-      "lastWeek": 13
+      "lastWeek": 18
     },
     {
       "rank": 5,
-      "trackId": "1440723145",
-      "title": "Monster Mash",
-      "artist": "Bobby \"Boris\" Pickett & The Crypt-Kickers",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1440723145.jpg",
+      "trackId": "1358462132",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1358462132.jpg",
       "movement": {
-        "type": "down",
-        "by": 3
+        "type": "new"
       },
-      "lastWeek": 2
+      "lastWeek": null
     },
     {
       "rank": 6,
-      "trackId": "1440662595",
-      "title": "This Is Halloween",
-      "artist": "The Citizens of Halloween",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1440662595.jpg",
-      "movement": {
-        "type": "down",
-        "by": 2
-      },
-      "lastWeek": 4
-    },
-    {
-      "rank": 7,
-      "trackId": "1765520596",
-      "title": "Big Dawgs",
-      "artist": "Hanumankind & Kalmi",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1765520596.jpg",
+      "trackId": "1830367136",
+      "title": "LEMONADE",
+      "artist": "Forrest Frank & The Figs",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1830367136.jpg",
       "movement": {
         "type": "up",
         "by": 9
       },
-      "lastWeek": 16
+      "lastWeek": 15
+    },
+    {
+      "rank": 7,
+      "trackId": "1421658123",
+      "title": "SICKO MODE",
+      "artist": "Travis Scott",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1421658123.jpg",
+      "movement": {
+        "type": "up",
+        "by": 7
+      },
+      "lastWeek": 14
     },
     {
       "rank": 8,
-      "trackId": "1443821690",
-      "title": "Spooky, Scary Skeletons",
-      "artist": "Andrew Gold",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1443821690.jpg",
+      "trackId": "1443711624",
+      "title": "Turn My Swag On",
+      "artist": "Soulja Boy Tell 'Em",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1443711624.jpg",
       "movement": {
-        "type": "same"
+        "type": "new"
       },
-      "lastWeek": 8
+      "lastWeek": null
     },
     {
       "rank": 9,
-      "trackId": "1482699500",
-      "title": "Spooky, Scary Skeletons (Undead Tombstone Remix)",
-      "artist": "Andrew Gold",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1482699500.jpg",
+      "trackId": "1440903439",
+      "title": "Lose Yourself",
+      "artist": "Eminem",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1440903439.jpg",
       "movement": {
-        "type": "down",
-        "by": 3
+        "type": "reentry"
       },
-      "lastWeek": 6
+      "lastWeek": null
     },
     {
       "rank": 10,
-      "trackId": "1443190324",
-      "title": "Crank That (Soulja Boy)",
-      "artist": "Soulja Boy Tell 'Em",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1443190324.jpg",
+      "trackId": "575998661",
+      "title": "Thunderstruck",
+      "artist": "AC/DC",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/575998661.jpg",
       "movement": {
         "type": "up",
         "by": 2
@@ -127,57 +126,56 @@
     },
     {
       "rank": 11,
-      "trackId": "1572051818",
-      "title": "Enter Sandman",
-      "artist": "Metallica",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1572051818.jpg",
+      "trackId": "1567699132",
+      "title": "AOK",
+      "artist": "Tai Verdes",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1567699132.jpg",
       "movement": {
-        "type": "down",
-        "by": 2
+        "type": "reentry"
       },
-      "lastWeek": 9
+      "lastWeek": null
     },
     {
       "rank": 12,
-      "trackId": "575998661",
-      "title": "Thunderstruck",
-      "artist": "AC/DC",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/575998661.jpg",
+      "trackId": "1765520596",
+      "title": "Big Dawgs",
+      "artist": "Hanumankind & Kalmi",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1765520596.jpg",
       "movement": {
         "type": "down",
-        "by": 2
+        "by": 5
       },
-      "lastWeek": 10
+      "lastWeek": 7
     },
     {
       "rank": 13,
-      "trackId": "1589119250",
-      "title": "Somebody's Watching Me",
-      "artist": "Rockwell",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1589119250.jpg",
-      "movement": {
-        "type": "down",
-        "by": 8
-      },
-      "lastWeek": 5
-    },
-    {
-      "rank": 14,
-      "trackId": "1421658123",
-      "title": "SICKO MODE",
-      "artist": "Travis Scott",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1421658123.jpg",
+      "trackId": "1262463311",
+      "title": "HandClap",
+      "artist": "Fitz and The Tantrums",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1262463311.jpg",
       "movement": {
         "type": "new"
       },
       "lastWeek": null
     },
     {
+      "rank": 14,
+      "trackId": "1577414972",
+      "title": "INDUSTRY BABY",
+      "artist": "Lil Nas X & Jack Harlow",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1577414972.jpg",
+      "movement": {
+        "type": "up",
+        "by": 3
+      },
+      "lastWeek": 17
+    },
+    {
       "rank": 15,
-      "trackId": "1830367136",
-      "title": "LEMONADE",
-      "artist": "Forrest Frank & The Figs",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1830367136.jpg",
+      "trackId": "971238507",
+      "title": "My House",
+      "artist": "Flo Rida",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/971238507.jpg",
       "movement": {
         "type": "new"
       },
@@ -185,22 +183,21 @@
     },
     {
       "rank": 16,
-      "trackId": "159294551",
-      "title": "Smooth Criminal",
-      "artist": "Michael Jackson",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/159294551.jpg",
+      "trackId": "353859978",
+      "title": "All I Do Is Win (feat. T-Pain, Ludacris, Snoop Dogg & Rick Ross)",
+      "artist": "DJ Khaled",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/353859978.jpg",
       "movement": {
-        "type": "down",
-        "by": 2
+        "type": "reentry"
       },
-      "lastWeek": 14
+      "lastWeek": null
     },
     {
       "rank": 17,
-      "trackId": "1577414972",
-      "title": "INDUSTRY BABY",
-      "artist": "Lil Nas X & Jack Harlow",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1577414972.jpg",
+      "trackId": "1411628233",
+      "title": "Believer",
+      "artist": "Imagine Dragons",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1411628233.jpg",
       "movement": {
         "type": "new"
       },
@@ -208,22 +205,21 @@
     },
     {
       "rank": 18,
-      "trackId": "6769649578",
-      "title": "Shabang",
-      "artist": "Drake",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/6769649578.jpg",
+      "trackId": "560097694",
+      "title": "Can't Hold Us (feat. Ray Dalton)",
+      "artist": "Macklemore & Ryan Lewis",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/560097694.jpg",
       "movement": {
-        "type": "up",
-        "by": 2
+        "type": "new"
       },
-      "lastWeek": 20
+      "lastWeek": null
     },
     {
       "rank": 19,
-      "trackId": "1418145097",
-      "title": "Narco",
-      "artist": "Blasterjaxx & Timmy Trumpet",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1418145097.jpg",
+      "trackId": "6791695695",
+      "title": "Dead Fresh",
+      "artist": "Lil Baby",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/6791695695.jpg",
       "movement": {
         "type": "new"
       },
@@ -231,10 +227,10 @@
     },
     {
       "rank": 20,
-      "trackId": "1761365449",
-      "title": "The Largest",
-      "artist": "BigXthaPlug",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1761365449.jpg",
+      "trackId": "1786000124",
+      "title": "Gasolina",
+      "artist": "Daddy Yankee",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1786000124.jpg",
       "movement": {
         "type": "reentry"
       },
