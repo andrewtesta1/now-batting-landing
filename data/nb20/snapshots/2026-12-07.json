@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "chartDate": "2026-12-07",
+  "window": {
+    "start": "2026-11-09",
+    "end": "2026-12-06",
+    "days": 28,
+    "timezone": "America/New_York"
+  },
+  "generatedAt": "2026-12-08T00:33:11.368Z",
+  "backfilled": false,
+  "method": {
+    "activity": "song_selected",
+    "rankBy": "distinct CHOs",
+    "minChos": 3,
+    "size": 20
+  },
+  "entryCount": 10,
+  "entries": [
+    {
+      "rank": 1,
+      "key": "dead fresh|lil baby",
+      "trackId": "6791695695",
+      "title": "Dead Fresh",
+      "artist": "Lil Baby",
+      "album": "Dead Fresh - Single",
+      "artwork": "/nb20/art/6791695695.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/dead-fresh/6791695694?i=6791695695",
+      "cleanEdit": true,
+      "otherVersionIds": [
+        "6843109722"
+      ]
+    },
+    {
+      "rank": 2,
+      "key": "narco|blasterjaxx",
+      "trackId": "1418145097",
+      "title": "Narco",
+      "artist": "Blasterjaxx & Timmy Trumpet",
+      "album": "Narco - Single",
+      "artwork": "/nb20/art/1418145097.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/narco/1418143702?i=1418145097",
+      "cleanEdit": false,
+      "otherVersionIds": []
+    },
+    {
+      "rank": 3,
+      "key": "pretty girls walk|big boss vette",
+      "trackId": "1631464175",
+      "title": "Pretty Girls Walk",
+      "artist": "Big Boss Vette",
+      "album": "Pretty Girls Walk - Single",
+      "artwork": "/nb20/art/1631464175.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/pretty-girls-walk/1631464174?i=1631464175",
+      "cleanEdit": true,
+      "otherVersionIds": []
+    },
+    {
+      "rank": 4,
+      "key": "bby wow|karol g",
+      "trackId": "6796864754",
+      "title": "BbY WOW",
+      "artist": "KAROL G, Judeline & rusowsky",
+      "album": "NO ME ARREPIENTO DE SENTIR TANTO",
+      "artwork": "/nb20/art/6796864754.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+      "cleanEdit": false,
+      "otherVersionIds": []
+    },
+    {
+      "rank": 5,
+      "key": "aok|tai verdes",
+      "trackId": "1567699132",
+      "title": "AOK",
+      "artist": "Tai Verdes",
+      "album": "TV",
+      "artwork": "/nb20/art/1567699132.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/aok/1567699119?i=1567699132",
+      "cleanEdit": true,
+      "otherVersionIds": []
+    },
+    {
+      "rank": 6,
+      "key": "fe n|travis scott",
+      "trackId": "1708274783",
+      "title": "FE!N (feat. Playboi Carti)",
+      "artist": "Travis Scott",
+      "album": "UTOPIA",
+      "artwork": "/nb20/art/1708274783.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/fe-n-feat-playboi-carti/1708274558?i=1708274783",
+      "cleanEdit": true,
+      "otherVersionIds": []
+    },
+    {
+      "rank": 7,
+      "key": "fireball|pitbull",
+      "trackId": "933984097",
+      "title": "Fireball (feat. John Ryan)",
+      "artist": "Pitbull",
+      "album": "Globalization",
+      "artwork": "/nb20/art/933984097.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/fireball-feat-john-ryan/933984003?i=933984097",
+      "cleanEdit": false,
+      "otherVersionIds": [
+        "902800356"
+      ]
+    },
+    {
+      "rank": 8,
+      "key": "jingle bell rock|bobby helms",
+      "trackId": "1358462132",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "album": "Jingle Bell Rock / Captain Santa Claus (And His Reindeer Space Patrol) - Single",
+      "artwork": "/nb20/art/1358462132.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+      "cleanEdit": false,
+      "otherVersionIds": []
+    },
+    {
+      "rank": 9,
+      "key": "lemonade|forrest frank",
+      "trackId": "1830367136",
+      "title": "LEMONADE",
+      "artist": "Forrest Frank & The Figs",
+      "album": "LEMONADE - Single",
+      "artwork": "/nb20/art/1830367136.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/lemonade/1830367135?i=1830367136",
+      "cleanEdit": false,
+      "otherVersionIds": []
+    },
+    {
+      "rank": 10,
+      "key": "sicko mode|travis scott",
+      "trackId": "1421658123",
+      "title": "SICKO MODE",
+      "artist": "Travis Scott",
+      "album": "ASTROWORLD",
+      "artwork": "/nb20/art/1421658123.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/sicko-mode/1421658111?i=1421658123",
+      "cleanEdit": true,
+      "otherVersionIds": []
+    }
+  ],
+  "onDeck": []
+}
