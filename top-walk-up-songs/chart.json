@@ -1,53 +1,52 @@
 {
   "version": 1,
-  "chartDate": "2026-12-07",
+  "chartDate": "2026-12-14",
   "window": {
-    "start": "2026-11-09",
-    "end": "2026-12-06"
+    "start": "2026-11-16",
+    "end": "2026-12-13"
   },
   "url": "https://www.nowbattingapp.com/top-walk-up-songs",
   "entries": [
     {
       "rank": 1,
-      "trackId": "6791695695",
-      "title": "Dead Fresh",
-      "artist": "Lil Baby",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/6791695695.jpg",
+      "trackId": "1443832242",
+      "title": "Run Rudolph Run",
+      "artist": "Chuck Berry",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1443832242.jpg",
       "movement": {
-        "type": "up",
-        "by": 18
-      },
-      "lastWeek": 19
-    },
-    {
-      "rank": 2,
-      "trackId": "1418145097",
-      "title": "Narco",
-      "artist": "Blasterjaxx & Timmy Trumpet",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1418145097.jpg",
-      "movement": {
-        "type": "reentry"
+        "type": "new"
       },
       "lastWeek": null
     },
     {
-      "rank": 3,
-      "trackId": "1631464175",
-      "title": "Pretty Girls Walk",
-      "artist": "Big Boss Vette",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1631464175.jpg",
+      "rank": 2,
+      "trackId": "1358462132",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1358462132.jpg",
       "movement": {
-        "type": "down",
-        "by": 1
+        "type": "up",
+        "by": 6
       },
-      "lastWeek": 2
+      "lastWeek": 8
+    },
+    {
+      "rank": 3,
+      "trackId": "202117984",
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/202117984.jpg",
+      "movement": {
+        "type": "new"
+      },
+      "lastWeek": null
     },
     {
       "rank": 4,
-      "trackId": "6796864754",
-      "title": "BbY WOW",
-      "artist": "KAROL G, Judeline & rusowsky",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/6796864754.jpg",
+      "trackId": "1441053440",
+      "title": "You're A Mean One, Mr. Grinch",
+      "artist": "Tyler, The Creator",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1441053440.jpg",
       "movement": {
         "type": "new"
       },
@@ -55,74 +54,14 @@
     },
     {
       "rank": 5,
-      "trackId": "1567699132",
-      "title": "AOK",
-      "artist": "Tai Verdes",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1567699132.jpg",
-      "movement": {
-        "type": "up",
-        "by": 6
-      },
-      "lastWeek": 11
-    },
-    {
-      "rank": 6,
-      "trackId": "1708274783",
-      "title": "FE!N (feat. Playboi Carti)",
-      "artist": "Travis Scott",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1708274783.jpg",
+      "trackId": "1434774881",
+      "title": "Rockin' Around the Christmas Tree (Single Version)",
+      "artist": "Brenda Lee",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1434774881.jpg",
       "movement": {
         "type": "new"
       },
       "lastWeek": null
-    },
-    {
-      "rank": 7,
-      "trackId": "933984097",
-      "title": "Fireball (feat. John Ryan)",
-      "artist": "Pitbull",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/933984097.jpg",
-      "movement": {
-        "type": "down",
-        "by": 6
-      },
-      "lastWeek": 1
-    },
-    {
-      "rank": 8,
-      "trackId": "1358462132",
-      "title": "Jingle Bell Rock",
-      "artist": "Bobby Helms",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1358462132.jpg",
-      "movement": {
-        "type": "down",
-        "by": 3
-      },
-      "lastWeek": 5
-    },
-    {
-      "rank": 9,
-      "trackId": "1830367136",
-      "title": "LEMONADE",
-      "artist": "Forrest Frank & The Figs",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1830367136.jpg",
-      "movement": {
-        "type": "down",
-        "by": 3
-      },
-      "lastWeek": 6
-    },
-    {
-      "rank": 10,
-      "trackId": "1421658123",
-      "title": "SICKO MODE",
-      "artist": "Travis Scott",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1421658123.jpg",
-      "movement": {
-        "type": "down",
-        "by": 3
-      },
-      "lastWeek": 7
     }
   ]
 }
