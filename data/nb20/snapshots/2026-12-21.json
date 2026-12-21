@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "chartDate": "2026-12-21",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-12-20",
+    "days": 28,
+    "timezone": "America/New_York"
+  },
+  "generatedAt": "2026-12-21T20:16:37.437Z",
+  "backfilled": false,
+  "method": {
+    "activity": "song_selected",
+    "rankBy": "distinct CHOs",
+    "minChos": 3,
+    "size": 20
+  },
+  "entryCount": 3,
+  "entries": [
+    {
+      "rank": 1,
+      "key": "jingle bell rock|bobby helms",
+      "trackId": "1358462132",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "album": "Jingle Bell Rock / Captain Santa Claus (And His Reindeer Space Patrol) - Single",
+      "artwork": "/nb20/art/1358462132.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+      "cleanEdit": false,
+      "otherVersionIds": []
+    },
+    {
+      "rank": 2,
+      "key": "last christmas|wham",
+      "trackId": "202117984",
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "album": "Last Christmas - Single",
+      "artwork": "/nb20/art/202117984.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
+      "cleanEdit": false,
+      "otherVersionIds": [
+        "282658482"
+      ]
+    },
+    {
+      "rank": 3,
+      "key": "run rudolph run|chuck berry",
+      "trackId": "1443832242",
+      "title": "Run Rudolph Run",
+      "artist": "Chuck Berry",
+      "album": "Rock 'n Roll Rarities",
+      "artwork": "/nb20/art/1443832242.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
+      "cleanEdit": false,
+      "otherVersionIds": []
+    }
+  ],
+  "onDeck": []
+}

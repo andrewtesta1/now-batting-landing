@@ -1,67 +1,47 @@
 {
   "version": 1,
-  "chartDate": "2026-12-14",
+  "chartDate": "2026-12-21",
   "window": {
-    "start": "2026-11-16",
-    "end": "2026-12-13"
+    "start": "2026-11-23",
+    "end": "2026-12-20"
   },
   "url": "https://www.nowbattingapp.com/top-walk-up-songs",
   "entries": [
     {
       "rank": 1,
-      "trackId": "1443832242",
-      "title": "Run Rudolph Run",
-      "artist": "Chuck Berry",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1443832242.jpg",
-      "movement": {
-        "type": "new"
-      },
-      "lastWeek": null
-    },
-    {
-      "rank": 2,
       "trackId": "1358462132",
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "artwork": "https://www.nowbattingapp.com/nb20/art/1358462132.jpg",
       "movement": {
         "type": "up",
-        "by": 6
+        "by": 1
       },
-      "lastWeek": 8
+      "lastWeek": 2
     },
     {
-      "rank": 3,
+      "rank": 2,
       "trackId": "202117984",
       "title": "Last Christmas (Single Version)",
       "artist": "Wham!",
       "artwork": "https://www.nowbattingapp.com/nb20/art/202117984.jpg",
       "movement": {
-        "type": "new"
+        "type": "up",
+        "by": 1
       },
-      "lastWeek": null
+      "lastWeek": 3
     },
     {
-      "rank": 4,
-      "trackId": "1441053440",
-      "title": "You're A Mean One, Mr. Grinch",
-      "artist": "Tyler, The Creator",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1441053440.jpg",
+      "rank": 3,
+      "trackId": "1443832242",
+      "title": "Run Rudolph Run",
+      "artist": "Chuck Berry",
+      "artwork": "https://www.nowbattingapp.com/nb20/art/1443832242.jpg",
       "movement": {
-        "type": "new"
+        "type": "down",
+        "by": 2
       },
-      "lastWeek": null
-    },
-    {
-      "rank": 5,
-      "trackId": "1434774881",
-      "title": "Rockin' Around the Christmas Tree (Single Version)",
-      "artist": "Brenda Lee",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1434774881.jpg",
-      "movement": {
-        "type": "new"
-      },
-      "lastWeek": null
+      "lastWeek": 1
     }
   ]
 }
