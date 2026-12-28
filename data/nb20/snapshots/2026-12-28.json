@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "chartDate": "2026-12-28",
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-27",
+    "days": 28,
+    "timezone": "America/New_York"
+  },
+  "generatedAt": "2026-12-28T21:31:57.951Z",
+  "backfilled": false,
+  "method": {
+    "activity": "song_selected",
+    "rankBy": "distinct CHOs",
+    "minChos": 3,
+    "size": 20
+  },
+  "entryCount": 0,
+  "entries": [],
+  "onDeck": []
+}

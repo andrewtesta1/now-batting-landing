@@ -1,47 +1,10 @@
 {
   "version": 1,
-  "chartDate": "2026-12-21",
+  "chartDate": "2026-12-28",
   "window": {
-    "start": "2026-11-23",
-    "end": "2026-12-20"
+    "start": "2026-11-30",
+    "end": "2026-12-27"
   },
   "url": "https://www.nowbattingapp.com/top-walk-up-songs",
-  "entries": [
-    {
-      "rank": 1,
-      "trackId": "1358462132",
-      "title": "Jingle Bell Rock",
-      "artist": "Bobby Helms",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1358462132.jpg",
-      "movement": {
-        "type": "up",
-        "by": 1
-      },
-      "lastWeek": 2
-    },
-    {
-      "rank": 2,
-      "trackId": "202117984",
-      "title": "Last Christmas (Single Version)",
-      "artist": "Wham!",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/202117984.jpg",
-      "movement": {
-        "type": "up",
-        "by": 1
-      },
-      "lastWeek": 3
-    },
-    {
-      "rank": 3,
-      "trackId": "1443832242",
-      "title": "Run Rudolph Run",
-      "artist": "Chuck Berry",
-      "artwork": "https://www.nowbattingapp.com/nb20/art/1443832242.jpg",
-      "movement": {
-        "type": "down",
-        "by": 2
-      },
-      "lastWeek": 1
-    }
-  ]
+  "entries": []
 }
